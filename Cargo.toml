@@ -12,7 +12,7 @@ askama = "0.12"
 serde = { version = "1", features = ["derive"] }
 toml = "0.8"
 argon2 = "0.5"
-rand = "0.8"
+rand = "0.9"
 notify = "7"
 tower-http = { version = "0.6", features = ["fs"] }
 tracing = "0.1"
